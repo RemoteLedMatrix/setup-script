@@ -1,0 +1,21 @@
+[project]
+name = "setup-script"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "esp-idf-nvs-partition-gen>=0.4.0",
+    "esptool>=5.7.0,<6",
+    "httpx>=0.29.0",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "pyserial>=3.5",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
